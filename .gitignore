@@ -1,41 +1,78 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
 
-# dependencies
-/node_modules
-/.pnp
-.pnp.*
-.yarn/*
-!.yarn/patches
-!.yarn/plugins
-!.yarn/releases
-!.yarn/versions
+# Next.js
+.next/
+out/
+build/
+dist/
 
-# testing
-/coverage
+# Production
+vercel.json
+.env
+.env.local
+.env.production
+.env.development.local
+.env.test.local
+.env.production.local
 
-# next.js
-/.next/
-/out/
-
-# production
-/build
-
-# misc
-.DS_Store
-*.pem
-
-# debug
+# Debug
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# env files (can opt-in for committing if needed)
-.env*
+# Misc
+.DS_Store
+*.pem
 
-# vercel
+# Local env files
+.env*.local
+
+# Vercel
 .vercel
 
-# typescript
+# Typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Backup files (as requested)
+*.backup
+*.bak
+*.tmp
+*.swp
+*~ 
+
+# Text files
+New Text Document.txt
+*.txt
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# Logs
+logs/
+*.log
+
+# Prisma
+prisma/*.db
+prisma/*.db-journal
+
+# Uploads
+public/uploads/
+
+# OS
+Thumbs.db
+Desktop.ini
+.vercel
+
+# Text files
+*.txt
+*.backup
+*.bak
+*.tmp
+New Text Document.txt
